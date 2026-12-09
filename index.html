@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+
+    <!-- Google Font: Prompt -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f0f7ff;
+            color: #334155;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: linear-gradient(180deg, #168bd8, #075985);
+            color: white;
+            min-height: 100vh;
+            padding: 35px 25px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .sidebar h4 {
+            font-weight: 600;
+        }
+
+        .sidebar p {
+            font-size: 14px;
+            color: #dbeafe;
+        }
+
+        .sidebar .nav-link {
+            color: #e0f2fe;
+            padding: 12px 15px;
+            border-radius: 10px;
+            margin-top: 7px;
+            transition: 0.3s;
+        }
+
+        .sidebar .nav-link:hover,
+        .sidebar .nav-link.active {
+            background: #ffffff;
+            color: #0879bd;
+        }
+
+        .contact-info {
+            margin-top: 30px;
+            font-size: 14px;
+        }
+
+        .contact-info p {
+            margin-bottom: 15px;
+            word-break: break-word;
+        }
+
+        /* Main content */
+        .main-content {
+            padding: 50px;
+        }
+
+        .section-card {
+            background: white;
+            border-radius: 18px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(0, 90, 150, 0.06);
+        }
+
+        .section-title {
+            color: #0879bd;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .section-title i {
+            margin-right: 10px;
+        }
+
+        .highlight {
+            color: #168bd8;
+            font-weight: 600;
+        }
+
+        .skill-badge {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 9px 16px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        .timeline {
+            border-left: 3px solid #7dd3fc;
+            padding-left: 20px;
+        }
+
+        .timeline-item {
+            margin-bottom: 25px;
+        }
+
+        .timeline-item h5 {
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        .timeline-item small {
+            color: #168bd8;
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                min-height: auto;
+            }
+
+            .main-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <!-- LEFT SIDEBAR / NAVBAR -->
+        <nav class="col-md-3 col-lg-3 sidebar">
+
+            <div class="text-center">
+                <img src="https://via.placeholder.com/150"
+                     class="profile-img" alt="Profile">
+
+                <h4>วิชรัตน์ เพิ่มสันเทียะ</h4>
+                <p>นักศึกษา</p>
+            </div>
+
+            <hr class="border-light">
+
+            <ul class="nav flex-column">
+                <li class="nav-item">
+                    <a href="#about" class="nav-link active">
+                        <i class="bi bi-person"></i> เกี่ยวกับฉัน
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">
+                        <i class="bi bi-mortarboard"></i> ประวัติการศึกษา
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">
+                        <i class="bi bi-briefcase"></i> ประสบการณ์
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">
+                        <i class="bi bi-lightbulb"></i> ทักษะความสามารถ
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">
+                        <i class="bi bi-envelope"></i> ติดต่อฉัน
+                    </a>
+                </li>
+            </ul>
+
+            <hr class="border-light">
+
+            <div class="contact-info">
+                <h6 class="fw-bold mb-3">ข้อมูลส่วนตัว</h6>
+                <p><i class="bi bi-calendar3 me-2"></i> 15 ตุลาคม 2548</p>
+                <p><i class="bi bi-geo-alt me-2"></i> นครราชสีมา</p>
+                <p><i class="bi bi-telephone me-2"></i> 0988570981</p>
+                <p><i class="bi bi-envelope me-2"></i> example@email.com</p>
+            </div>
+
+        </nav>
+
+        <!-- RIGHT CONTENT -->
+        <main class="col-md-9 col-lg-9 main-content">
+
+            <!-- ABOUT -->
+            <section id="about" class="section-card">
+                <h3 class="section-title">
+                    <i class="bi bi-person-circle"></i> เกี่ยวกับฉัน
+                </h3>
+
+                <h2 class="fw-bold">สวัสดีครับ <span class="highlight">วิชรัตน์ เพิ่มสันเทียะ</span></h2>
+
+                <p class="mt-3">
+                    ผมเป็นนักศึกษาที่มีความสนใจด้านเทคโนโลยี
+                    การออกแบบเว็บไซต์ และการพัฒนาโปรแกรม
+                    มีความตั้งใจเรียนรู้สิ่งใหม่ ๆ
+                    พร้อมพัฒนาทักษะและประสบการณ์ในการทำงาน
+                </p>
+            </section>
+
+            <!-- EDUCATION -->
+            <section id="education" class="section-card">
+                <h3 class="section-title">
+                    <i class="bi bi-mortarboard"></i> ประวัติการศึกษา
+                </h3>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h5>ระดับปริญญาตรี / ปวส.</h5>
+                        <small>2567 - ปัจจุบัน</small>
+                        <p class="mb-0">มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน / ระบบสารสนเทศ </p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h5>ระดับมัธยมศึกษา</h5>
+                        <small>2561 - 2566</small>
+                        <p class="mb-0">โรงเรียนบ้านนา</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EXPERIENCE -->
+            <section id="experience" class="section-card">
+                <h3 class="section-title">
+                    <i class="bi bi-briefcase"></i> ประสบการณ์และผลงาน
+                </h3>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h5>การพัฒนาเว็บไซต์</h5>
+                        <small>ผลงานระหว่างการศึกษา</small>
+                        <p>ออกแบบและพัฒนาเว็บไซต์ด้วย HTML, CSS และ Bootstrap</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h5>โครงงานนักศึกษา</h5>
+                        <small>ผลงานโครงงาน</small>
+                        <p>ร่วมวางแผน ออกแบบ และพัฒนาระบบสารสนเทศ</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SKILLS -->
+            <section id="skills" class="section-card">
+                <h3 class="section-title">
+                    <i class="bi bi-lightbulb"></i> ทักษะความสามารถ
+                </h3>
+
+                <span class="skill-badge">HTML</span>
+                <span class="skill-badge">CSS</span>
+                <span class="skill-badge">Bootstrap 5</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">C++</span>
+                <span class="skill-badge">Microsoft Office</span>
+                <span class="skill-badge">Teamwork</span>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact" class="section-card">
+                <h3 class="section-title">
+                    <i class="bi bi-envelope"></i> ติดต่อฉัน
+                </h3>
+
+                <p><i class="bi bi-telephone text-primary me-2"></i> 08X-XXX-XXXX</p>
+                <p><i class="bi bi-envelope text-primary me-2"></i> example@email.com</p>
+                <p><i class="bi bi-facebook text-primary me-2"></i> Facebook: ชื่อผู้ใช้งาน</p>
+
+                <a href="mailto:example@email.com" class="btn btn-primary mt-2">
+                    <i class="bi bi-send"></i> ส่งอีเมล
+                </a>
+            </section>
+
+            <footer class="text-center text-secondary pb-3">
+                <small>© 2026 My Resume | Designed with Bootstrap 5</small>
+            </footer>
+
+        </main>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
